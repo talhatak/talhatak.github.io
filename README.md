@@ -9,7 +9,7 @@ Open `index.html` in a browser, or run `python -m http.server 8000` from this fo
 ## GitHub Pages
 
 1. Create a public GitHub repository. Name it `talhatak.github.io` for the address `https://talhatak.github.io`, or choose another name for a project site.
-2. Push `index.html`, `styles.css`, `script.js`, `theme.js`, `experience.js`, the `data/` and `blender-profile/` folders, `.nojekyll`, and `Talha Arshad Khan CV.pdf` to the repository's `main` branch.
+2. Push `index.html`, `styles.css`, `script.js`, `theme.js`, `experience.js`, the `data/` and `blender-profile/` folders, and `.nojekyll` to the repository's `main` branch.
 3. In the repository, open **Settings → Pages**. Under **Build and deployment**, select **Deploy from a branch**, choose **main** and **/ (root)**, then save.
 4. GitHub Pages will display the deployed address when publication completes.
 
@@ -36,9 +36,8 @@ The main page links to `blender-profile/`, which is served at `/blender-profile/
 - Colors, typography, layout, and responsive breakpoints: `styles.css`.
 - Clipboard feedback, footer year, navigation state, and cursor effects: `script.js`. A soft blue halo follows the mouse, expands over controls, and ripples on clicks. Effects are disabled for touch pointers and reduced motion preferences; the native cursor remains visible.
 - Light/dark toggle and saved theme preference: `theme.js`. The first visit follows the system theme; a manual choice is saved in browser storage. System theme changes are followed until a manual choice is made.
-- Replace the CV PDF using the same filename to update both download links.
 
-Content is based on the supplied CV. Client work is attributed to Odolution; no unprovided project demo or source links are invented. The phone number is omitted from the webpage, but remains in the downloadable original CV. Review the CV before making the repository public.
+Content is based on the supplied CV. Client work is attributed to Odolution; no unprovided project demo or source links are invented. The phone number and CV download links are omitted from the webpage.
 
 ## Updating experience
 
@@ -63,6 +62,6 @@ Copy an existing object or add one like this inside the array:
 
 `period`, `title`, and `company` must be nonempty strings. `description` is an array of paragraph strings; `achievements` is an optional array of bullet strings and may be omitted. Separate objects with commas, use double quotes, and do not add a comma after the final object. Content is rendered as plain text, so HTML markup is unnecessary.
 
-Save the JSON, refresh your local preview, and push the updated file to publish it. Use `python -m http.server 8000` or an editor's local server: browsers generally block fetching JSON when HTML is opened directly with `file://`. If the JSON cannot load or is invalid, the page offers the CV instead.
+Save the JSON, refresh your local preview, and push the updated file to publish it. Use `python -m http.server 8000` or an editor's local server: browsers generally block fetching JSON when HTML is opened directly with `file://`. If the JSON cannot load or is invalid, the page displays a contact link instead.
 
 Google Fonts provides DM Sans and DM Serif Display. System sans-serif and Georgia fallbacks are included for offline use. There are no trackers, backend services, or build dependencies. The 3D page uses the locally bundled model-viewer library on demand.

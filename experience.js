@@ -68,9 +68,9 @@
       status.textContent = rows.length ? '' : 'Experience details will be added soon.';
     } catch (error) {
       status.textContent = 'Experience details could not load. ';
-      const cvLink = textElement('a', 'View my CV instead.', 'text-link');
-      cvLink.href = 'Talha%20Arshad%20Khan%20CV.pdf';
-      status.append(cvLink);
+      const contactLink = textElement('a', 'Get in touch.', 'text-link');
+      contactLink.href = '#contact';
+      status.append(contactLink);
       console.error('Unable to load experience:', error);
     } finally {
       timeline.setAttribute('aria-busy', 'false');
