@@ -1,0 +1,31 @@
+[
+  {
+    "period": "Sep 2025 — Sep 2026",
+    "title": "Odoo Technical Consultant / Developer",
+    "company": "Odolution",
+    "description": [
+      "Delivered custom modules, POS changes, reports, and integrations for live Odoo deployments. Worked directly with clients and functional consultants to translate requirements into working software.",
+      "Additional work included school management reports for Rangoonwala, Purchase / Sales / Inventory customizations for Hybrid Tech, and Odolution’s internal ERP."
+    ],
+    "achievements": [
+      "Reduced report load times from ~60 seconds to 35–40 seconds through SQL optimization.",
+      "Recognized as Employee of the Month within four months of joining."
+    ]
+  },
+  {
+    "period": "May 2025 — Aug 2025",
+    "title": "Odoo Technical Intern",
+    "company": "Odolution",
+    "description": [
+      "Completed intensive development training in three weeks and began contributing to live client projects in week four, working with the Technical Lead on custom modules and client requirements."
+    ]
+  },
+  {
+    "period": "Sep 2026 — Oct 2026",
+    "title": "Odoo Functional Training",
+    "company": "Odolution",
+    "description": [
+      "Continued developing the functional understanding that connects technical implementation with business workflows."
+    ]
+  }
+]
